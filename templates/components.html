@@ -1,0 +1,44 @@
+{% component graphs(file, id) %}
+{%- set data = load_data(path=file) -%}
+{%- set block = data[id] -%}
+<div class="cw-carousel-stack" data-graph-block="{{ id }}">
+<div class="cw-tabbed-carousel">
+<div class="cw-tabbed-carousel-tabs" role="tablist">
+{%- for tab in block.tabs -%}
+<button type="button" class="cw-tabbed-carousel-tab{% if loop.first %} cw-tabbed-carousel-tab--active{% endif %}" role="tab" aria-selected="{% if loop.first %}true{% else %}false{% endif %}" data-tab-index="{{ loop.index0 }}">{{ tab.label }}</button>
+{%- endfor -%}
+</div>
+{%- for tab in block.tabs -%}
+{%- set is_active_tab = loop.first -%}
+{%- set slide_count = tab.images | length -%}
+<div class="cw-tabbed-carousel-panel" role="tabpanel" data-tab-panel="{{ loop.index0 }}"{% if not is_active_tab %} hidden{% endif %}>
+<div class="cw-carousel" data-active-index="0" data-slide-count="{{ slide_count }}">
+<div class="cw-carousel-stage" style="aspect-ratio: {{ tab.ratio }};">
+{%- if slide_count > 1 -%}
+<button type="button" class="cw-carousel-arrow cw-carousel-arrow--previous" aria-label="Previous image">&lsaquo;</button>
+{%- endif -%}
+{%- for img in tab.images -%}
+{%- set is_initial_slide = is_active_tab and loop.first -%}
+<img class="cw-carousel-image" {% if is_initial_slide %}src="{{ img.src }}" loading="lazy"{% else %}data-src="{{ img.src }}"{% endif %} alt="{{ img.alt | default(value='') }}" decoding="async"{% if not loop.first %} hidden{% endif %}>
+{%- endfor -%}
+{%- if slide_count > 1 -%}
+<button type="button" class="cw-carousel-arrow cw-carousel-arrow--next" aria-label="Next image">&rsaquo;</button>
+{%- endif -%}
+</div>
+{%- if slide_count > 1 -%}
+<div class="cw-carousel-dots" aria-label="Select image">
+{%- for img in tab.images -%}
+<button type="button" class="cw-carousel-dot{% if loop.first %} cw-carousel-dot--active{% endif %}" aria-label="Show image {{ loop.index }}" aria-current="{% if loop.first %}true{% else %}false{% endif %}" data-slide-index="{{ loop.index0 }}"></button>
+{%- endfor -%}
+</div>
+{%- endif -%}
+</div>
+</div>
+{%- endfor -%}
+</div>
+</div>
+{% endcomponent graphs %}
+
+{% component local_img(path, alt="", width="", height="") %}
+<img src="{{ get_url(path=path) }}" alt="{{ alt }}"{% if width != "" %} width="{{ width }}"{% endif %}{% if height != "" %} height="{{ height }}"{% endif %} loading="lazy" decoding="async">
+{% endcomponent local_img %}

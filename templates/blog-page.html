@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} | {{ config.title }}{% endblock %}
+
+{% block meta %}
+{% if page.description %}
+<meta name="description" content="{{ page.description }}">
+{% endif %}
+{% endblock %}
+
+{% block content %}
+<article class="post-article">
+  <header class="post-header post-header--article">
+    <h1 class="post-article-title">{{ page.title }}</h1>
+    <div class="post-meta">
+      <time datetime="{{ page.date | date(format='%Y-%m-%d') }}">{{ page.date | date(format="%B %e, %Y") }}</time>
+      <span class="meta-sep">·</span>
+      <span>{{ page.extra.reading_time | default(value=page.reading_time) }} min read</span>
+    </div>
+    <div class="post-author">
+      <img
+        class="author-avatar"
+        src="{{ config.extra.author_avatar }}"
+        alt="{{ config.extra.author_name }}"
+        width="44"
+        height="44"
+        decoding="async"
+      >
+      <div class="author-info">
+        <a class="author-name" href="{{ config.extra.author_url }}" target="_blank" rel="noopener noreferrer">{{ config.extra.author_name }}</a>
+        <div class="author-title">{{ config.extra.author_title }}</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="markdown-body">
+    {{ page.content | safe }}
+  </div>
+</article>
+{% endblock %}
+
+{% block toc %}
+{% if page.toc %}
+<div class="sidebar-sticky toc-container">
+  <nav class="toc-nav" aria-label="On this page">
+    <ul class="toc-list toc-list--root">
+      {% for h1 in page.toc %}
+      <li class="toc-item">
+        <a class="toc-link" href="{{ h1.permalink | safe }}">{{ h1.title }}</a>
+        {% if h1.children %}
+        <ul class="toc-list">
+          {% for h2 in h1.children %}
+          <li class="toc-item">
+            <a class="toc-link" href="{{ h2.permalink | safe }}">{{ h2.title }}</a>
+            {% if h2.children %}
+            <ul class="toc-list">
+              {% for h3 in h2.children %}
+              <li class="toc-item">
+                <a class="toc-link" href="{{ h3.permalink | safe }}">{{ h3.title }}</a>
+                {% if h3.children %}
+                <ul class="toc-list">
+                  {% for h4 in h3.children %}
+                  <li class="toc-item">
+                    <a class="toc-link" href="{{ h4.permalink | safe }}">{{ h4.title }}</a>
+                  </li>
+                  {% endfor %}
+                </ul>
+                {% endif %}
+              </li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </nav>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script defer src="{{ get_url(path='js/carousel.js') }}"></script>
+{% endblock %}

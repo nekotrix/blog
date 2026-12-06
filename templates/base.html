@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}{{ config.title }}{% endblock %}</title>
+  {% block meta %}
+  <meta name="description" content="Encoder deep dives, benchmarks, and analysis.">
+  {% endblock %}
+  <link rel="preload" href="{{ get_url(path='fonts/Inter.var.woff2') }}" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="{{ get_url(path='fonts/Mona-Sans.woff2') }}" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="{{ get_url(path='fonts/Monaspace-Neon.woff2') }}" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="stylesheet" href="{{ get_url(path='style.css') }}">
+  {% block head_extra %}{% endblock %}
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar-left" aria-label="Blog navigation">
+      <div class="sidebar-sticky">
+        <a class="sidebar-home-link{% if current_path is defined and current_path == '/' %} is-active{% endif %}" href="{{ get_url(path='/') }}">Home</a>
+        <div class="sidebar-heading">Recent posts</div>
+        {% set blog_section = get_section(path="blog/_index.md") %}
+        <nav class="sidebar-nav">
+          <ul class="sidebar-post-list">
+            {% for post in blog_section.pages %}
+            <li>
+              <a
+                class="sidebar-post-link{% if page is defined and page.permalink == post.permalink %} is-active{% endif %}"
+                href="{{ post.permalink }}"
+              >{{ post.title }}</a>
+            </li>
+            {% endfor %}
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      {% block content %}{% endblock %}
+    </main>
+
+    <aside class="sidebar-right" aria-label="Table of contents">
+      {% block toc %}{% endblock %}
+    </aside>
+  </div>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

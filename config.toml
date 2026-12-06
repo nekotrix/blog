@@ -1,0 +1,17 @@
+base_url = "https://nekotrix.github.io/blog"
+title = "Blog"
+compile_sass = true
+build_search_index = false
+generate_feeds = false
+
+[markdown]
+smart_punctuation = false
+
+[markdown.highlighting]
+theme = "dracula"
+
+[extra]
+author_name = "Trix"
+author_title = "Encoding enthusiast"
+author_url = "https://github.com/nekotrix/"
+author_avatar = "https://avatars.githubusercontent.com/u/93526043?s=96"

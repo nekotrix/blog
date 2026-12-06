@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% set blog_section = get_section(path="blog/_index.md") %}
+<div class="post-feed">
+  {% for post in blog_section.pages %}
+  <article class="post-card">
+    <header class="post-header">
+      <h2 class="post-card-title">
+        <a href="{{ post.permalink }}">{{ post.title }}</a>
+      </h2>
+      <div class="post-meta">
+        <time datetime="{{ post.date | date(format='%Y-%m-%d') }}">{{ post.date | date(format="%B %e, %Y") }}</time>
+        <span class="meta-sep">·</span>
+        <span>{{ post.extra.reading_time | default(value=post.reading_time) }} min read</span>
+      </div>
+    </header>
+
+    <div class="post-summary markdown-body">
+      {{ post.summary | regex_replace(pattern='<h1[^>]*>.*?</h1>', rep='') | safe }}
+    </div>
+
+    <div class="post-card-actions">
+      <a class="read-more-link" href="{{ post.permalink }}">Read More</a>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}
+
+{% block toc %}
+<div class="sidebar-sticky author-sidebar">
+  <div class="post-author">
+    <img
+      class="author-avatar"
+      src="{{ config.extra.author_avatar }}"
+      alt="{{ config.extra.author_name }}"
+      width="44"
+      height="44"
+      decoding="async"
+    >
+    <div class="author-info">
+      <a class="author-name" href="{{ config.extra.author_url }}" target="_blank" rel="noopener noreferrer">{{ config.extra.author_name }}</a>
+      <div class="author-title">{{ config.extra.author_title }}</div>
+    </div>
+  </div>
+</div>
+{% endblock %}
