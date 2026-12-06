@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <style>html,body{background-color:#111113;color:#e4e4e7;color-scheme:dark;}</style>
+  <title>Blog</title>
+  
+  <meta name="description" content="Encoder deep dives, benchmarks, and analysis.">
+  
+  <link rel="preload" href="https://nekotrix.github.io/blog/fonts/Inter.var.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="https://nekotrix.github.io/blog/fonts/Mona-Sans.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="https://nekotrix.github.io/blog/fonts/Monaspace-Neon.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://nekotrix.github.io/blog/style.css">
+  
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar-left" aria-label="Blog navigation">
+      <div class="sidebar-sticky">
+        <a class="sidebar-home-link is-active" href="https://nekotrix.github.io/blog">Home</a>
+        <div class="sidebar-heading">Recent posts</div>
+        
+        <nav class="sidebar-nav">
+          <ul class="sidebar-post-list">
+            
+            <li>
+              <a
+                class="sidebar-post-link"
+                href="https://nekotrix.github.io/blog/blog/svt-av1-fourth-deep-dive-p2/"
+              >Deep Dive into SVT-AV1&#39;s Evolution (Part 2): Encoder Parameters Revisited</a>
+            </li>
+            
+            <li>
+              <a
+                class="sidebar-post-link"
+                href="https://nekotrix.github.io/blog/blog/svt-av1-fourth-deep-dive-p1/"
+              >Deep Dive into SVT-AV1&#39;s Evolution (Part 1): Presets Analysis from v2.0 to v3.0</a>
+            </li>
+            
+            <li>
+              <a
+                class="sidebar-post-link"
+                href="https://nekotrix.github.io/blog/blog/svt-av1-third-deep-dive/"
+              >Better late than never: SVT-AV1 v2.2.x Deep Dive</a>
+            </li>
+            
+            <li>
+              <a
+                class="sidebar-post-link"
+                href="https://nekotrix.github.io/blog/blog/svt-av1-second-deep-dive/"
+              >Observing SVT-AV1 v2.1.0&#39;s improvements: A New Deep Dive</a>
+            </li>
+            
+            <li>
+              <a
+                class="sidebar-post-link"
+                href="https://nekotrix.github.io/blog/blog/svt-av1-deep-dive/"
+              >Encoding Animation with SVT-AV1: A Deep Dive</a>
+            </li>
+            
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      
+
+<div class="post-feed">
+  
+  <article class="post-card">
+    <header class="post-header">
+      <h2 class="post-card-title">
+        <a href="https://nekotrix.github.io/blog/blog/svt-av1-fourth-deep-dive-p2/">Deep Dive into SVT-AV1&#39;s Evolution (Part 2): Encoder Parameters Revisited</a>
+      </h2>
+      <div class="post-meta">
+        <time datetime="2025-07-02">July  2, 2025</time>
+        <span class="meta-sep">·</span>
+        <span>43 min read</span>
+      </div>
+    </header>
+
+    <div class="post-summary markdown-body">
+      
+<p>Welcome to the second part of my SVT-AV1 testing analysis!</p>
+    </div>
+
+    <div class="post-card-actions">
+      <a class="read-more-link" href="https://nekotrix.github.io/blog/blog/svt-av1-fourth-deep-dive-p2/">Read More</a>
+    </div>
+  </article>
+  
+  <article class="post-card">
+    <header class="post-header">
+      <h2 class="post-card-title">
+        <a href="https://nekotrix.github.io/blog/blog/svt-av1-fourth-deep-dive-p1/">Deep Dive into SVT-AV1&#39;s Evolution (Part 1): Presets Analysis from v2.0 to v3.0</a>
+      </h2>
+      <div class="post-meta">
+        <time datetime="2025-06-20">June 20, 2025</time>
+        <span class="meta-sep">·</span>
+        <span>39 min read</span>
+      </div>
+    </header>
+
+    <div class="post-summary markdown-body">
+      
+<p>It's been almost a year since SVT-AV1 v2.0.0 dropped in March 2024, and we finally got v3.0.0 in late February of this year. Minor versions v3.0.1 and v3.0.2 came along afterward with some bug fixes and ARM SIMD improvements, but they didn't meaningfully alter encoding results.</p>
+    </div>
+
+    <div class="post-card-actions">
+      <a class="read-more-link" href="https://nekotrix.github.io/blog/blog/svt-av1-fourth-deep-dive-p1/">Read More</a>
+    </div>
+  </article>
+  
+  <article class="post-card">
+    <header class="post-header">
+      <h2 class="post-card-title">
+        <a href="https://nekotrix.github.io/blog/blog/svt-av1-third-deep-dive/">Better late than never: SVT-AV1 v2.2.x Deep Dive</a>
+      </h2>
+      <div class="post-meta">
+        <time datetime="2024-11-14">November 14, 2024</time>
+        <span class="meta-sep">·</span>
+        <span>27 min read</span>
+      </div>
+    </header>
+
+    <div class="post-summary markdown-body">
+      
+<p>SVT-AV1 v2.2.0 was released in late August and a minor version v2.2.1 followed suit to adress some bugs. This blog post will focus on comparing this new encoder version to the last, on the basis of benchmarks and visual comparisons. We will quantify the new trade-offs between compression efficiency and encoding speed, so you can choose the right balance for your projects. Our metrics of choice today will be SSIMULACRA2 and XPSNR, used in conjonction with a revised methodology.</p>
+    </div>
+
+    <div class="post-card-actions">
+      <a class="read-more-link" href="https://nekotrix.github.io/blog/blog/svt-av1-third-deep-dive/">Read More</a>
+    </div>
+  </article>
+  
+  <article class="post-card">
+    <header class="post-header">
+      <h2 class="post-card-title">
+        <a href="https://nekotrix.github.io/blog/blog/svt-av1-second-deep-dive/">Observing SVT-AV1 v2.1.0&#39;s improvements: A New Deep Dive</a>
+      </h2>
+      <div class="post-meta">
+        <time datetime="2024-05-19">May 19, 2024</time>
+        <span class="meta-sep">·</span>
+        <span>13 min read</span>
+      </div>
+    </header>
+
+    <div class="post-summary markdown-body">
+      
+<p>SVT-AV1, the most scalable AV1 encoder, has received a new update and one may wonder if the old presets recommendation still holds today. We will delve into that in this blog post, based on a series of speed and visual quality benchmarks with SSIMULACRA2 and XPSNR of SVT-AV1 2.1.0 on a corpus of varied animated clips.</p>
+    </div>
+
+    <div class="post-card-actions">
+      <a class="read-more-link" href="https://nekotrix.github.io/blog/blog/svt-av1-second-deep-dive/">Read More</a>
+    </div>
+  </article>
+  
+  <article class="post-card">
+    <header class="post-header">
+      <h2 class="post-card-title">
+        <a href="https://nekotrix.github.io/blog/blog/svt-av1-deep-dive/">Encoding Animation with SVT-AV1: A Deep Dive</a>
+      </h2>
+      <div class="post-meta">
+        <time datetime="2023-12-30">December 30, 2023</time>
+        <span class="meta-sep">·</span>
+        <span>12 min read</span>
+      </div>
+    </header>
+
+    <div class="post-summary markdown-body">
+      
+<p>This blog post is based on a series of visual quality benchmarks with SSIMULACRA2 and speed benchmarks of SVT-AV1 1.8.0 on a corpus of animated clips.</p>
+    </div>
+
+    <div class="post-card-actions">
+      <a class="read-more-link" href="https://nekotrix.github.io/blog/blog/svt-av1-deep-dive/">Read More</a>
+    </div>
+  </article>
+  
+</div>
+
+    </main>
+
+    <aside class="sidebar-right" aria-label="Table of contents">
+      
+<div class="sidebar-sticky author-sidebar">
+  <div class="post-author">
+    <img
+      class="author-avatar"
+      src="https://avatars.githubusercontent.com/u/93526043?s=96"
+      alt="Trix"
+      width="44"
+      height="44"
+      decoding="async"
+    >
+    <div class="author-info">
+      <a class="author-name" href="https://github.com/nekotrix/" target="_blank" rel="noopener noreferrer">Trix</a>
+      <div class="author-title">Encoding enthusiast</div>
+    </div>
+  </div>
+</div>
+
+    </aside>
+  </div>
+  <footer class="site-footer">
+    <span>Content licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></span>
+    <span class="meta-sep">·</span>
+    <span>Code under <a href="https://github.com/nekotrix/blog/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a></span>
+    <span class="meta-sep">·</span>
+    <span>SVT-AV1 deep dives originally published on <a href="https://codecs.wiki" target="_blank" rel="noopener noreferrer">Codec Wiki</a></span>
+  </footer>
+  <script defer src="https://nekotrix.github.io/blog/js/carousel.js"></script>
+  
+</body>
+</html>

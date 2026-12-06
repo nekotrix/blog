@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://nekotrix.github.io/blog/</loc>
+    </url>
+    <url>
+        <loc>https://nekotrix.github.io/blog/blog/</loc>
+    </url>
+    <url>
+        <loc>https://nekotrix.github.io/blog/blog/svt-av1-deep-dive/</loc>
+        <lastmod>2023-12-30</lastmod>
+    </url>
+    <url>
+        <loc>https://nekotrix.github.io/blog/blog/svt-av1-fourth-deep-dive-p1/</loc>
+        <lastmod>2025-06-20</lastmod>
+    </url>
+    <url>
+        <loc>https://nekotrix.github.io/blog/blog/svt-av1-fourth-deep-dive-p2/</loc>
+        <lastmod>2025-07-02</lastmod>
+    </url>
+    <url>
+        <loc>https://nekotrix.github.io/blog/blog/svt-av1-second-deep-dive/</loc>
+        <lastmod>2024-05-19</lastmod>
+    </url>
+    <url>
+        <loc>https://nekotrix.github.io/blog/blog/svt-av1-third-deep-dive/</loc>
+        <lastmod>2024-11-14</lastmod>
+    </url>
+</urlset>
