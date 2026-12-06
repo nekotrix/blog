@@ -1064,5 +1064,3 @@ I want to extend my thanks a second time to the people who contributed, directly
 
 ---
 *Consider supporting me by making a donation on [my Ko-Fi page](https://ko-fi.com/nekotrix).*
-
-{}

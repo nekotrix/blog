@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <style>html,body{background-color:#111113;color:#e4e4e7;color-scheme:dark;}</style>
   <title>{% block title %}{{ config.title }}{% endblock %}</title>
   {% block meta %}
   <meta name="description" content="Encoder deep dives, benchmarks, and analysis.">
@@ -43,6 +45,7 @@
       {% block toc %}{% endblock %}
     </aside>
   </div>
+  <script defer src="{{ get_url(path='js/carousel.js') }}"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

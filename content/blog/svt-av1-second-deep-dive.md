@@ -386,5 +386,3 @@ My plans for the future regarding the blog post include:
 - an article focused on observing the evolution of SVT-AV1 since the beginning of its development, as well as comparisons with current aomenc, rav1e and SVT-AV1-PSY, including a quick look at the current state of AVM (development ground for AV2) in comparison to VVC's state.
 
 Thanks for reading!
-
-{}

@@ -5,7 +5,7 @@
     url("fonts/Mona-Sans.woff2") format("woff2-variations");
   font-weight: 500 900;
   font-stretch: 75% 125%;
-  font-display: swap;
+  font-display: fallback;
 }
 
 @font-face {
@@ -15,7 +15,7 @@
     url("fonts/Inter.var.woff2") format("woff2-variations");
   font-weight: 200 900;
   font-stretch: 75% 125%;
-  font-display: swap;
+  font-display: fallback;
 }
 
 @font-face {
@@ -25,7 +25,7 @@
     url("fonts/Monaspace-Neon.woff2") format("woff2-variations");
   font-weight: 200 900;
   font-stretch: 100% 100%;
-  font-display: swap;
+  font-display: fallback;
 }
 
 :root {
@@ -59,6 +59,7 @@ html {
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.65;
+  scrollbar-gutter: stable;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

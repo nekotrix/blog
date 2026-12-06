@@ -644,5 +644,3 @@ That said, here are my plans for future blog posts:
 Thanks for reading!
 
 *Support me by making a donation on [my Ko-Fi page](https://ko-fi.com/nekotrix), as a reward for my efforts and to compensate for the electricity bills of two whole weeks of non-stop encoding.*
-
-{}

@@ -846,5 +846,3 @@ I want to extend my thanks to the people who contributed, directly or indirectly
 
 ---
 *Consider supporting me by making a donation on [my Ko-Fi page](https://ko-fi.com/nekotrix), to reward my efforts and to compensate for the electricity bills of weeks of non-stop encoding.*
-
-{}
